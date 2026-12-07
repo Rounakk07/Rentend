@@ -1,0 +1,26 @@
+{
+  "name": "rentease-workspace",
+  "version": "1.0.0",
+  "description": "RentEase - Furniture & Appliance Rental Platform",
+  "scripts": {
+    "start": "concurrently -k -p \"[{name}]\" -n \"BACKEND,FRONTEND\" -c \"yellow.bold,cyan.bold\" \"npm start --prefix backend\" \"npm run dev --prefix frontend\"",
+    "dev": "concurrently -k -p \"[{name}]\" -n \"BACKEND,FRONTEND\" -c \"yellow.bold,cyan.bold\" \"npm start --prefix backend\" \"npm run dev --prefix frontend\"",
+    "server": "npm start --prefix backend",
+    "client": "npm run dev --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "seed": "npm run seed --prefix backend"
+  },
+  "dependencies": {
+    "concurrently": "^10.0.7"
+  },
+  "keywords": [
+    "furniture-rental",
+    "appliances-rental",
+    "fullstack",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "RentEase Team",
+  "license": "ISC"
+}
