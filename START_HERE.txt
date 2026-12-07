@@ -1,0 +1,41 @@
+===================================================================
+RENTEASE - FURNITURE & APPLIANCE RENTAL PLATFORM
+===================================================================
+
+Aapka pura project yahan perfectly organized hai:
+
+📁 backend/
+   ├── config/db.js          -> Database Connection (MongoDB / Embedded Auto-setup)
+   ├── models/               -> Database Schemas (User, Product, Order, Rental, Cart, Maintenance)
+   ├── controllers/          -> Business Logic (Products, Checkout, Rentals, Admin)
+   ├── routes/               -> REST API Endpoints (/api/products, /api/orders, etc.)
+   ├── utils/seedData.js     -> 17 Realistic Furniture & Appliance Products with specs
+   └── server.js             -> Backend Server (Port 5001)
+
+📁 frontend/
+   ├── src/pages/
+   │   ├── Home.jsx              -> Homepage (Hero, Categories, Testimonials, FAQ)
+   │   ├── Catalog.jsx           -> Product Listing with search, category & price filters
+   │   ├── ProductDetails.jsx    -> Dynamic Tenure Pricing (1, 3, 6, 12 months)
+   │   ├── CartPage.jsx          -> Shopping Cart with security deposit breakdown
+   │   ├── CheckoutPage.jsx      -> Delivery Scheduling, Address & Pay on Delivery
+   │   ├── CustomerDashboard.jsx -> Active Rentals, Extension & Return Requests
+   │   ├── Login.jsx             -> Sign In (with 1-click demo fill buttons)
+   │   └── admin/AdminDashboard.jsx -> Admin Console (MRR, Inventory CRUD, Approvals)
+   ├── src/components/       -> Navbar, Footer, ProductCard, SkeletonLoader
+   ├── src/context/          -> AuthContext, CartContext, ToastContext
+   └── index.html            -> Web app entry point
+
+📄 start.sh                  -> One-Click Launch Script (Terminal me run karein)
+📄 package.json              -> Root workspace orchestrator
+📄 README.md                 -> Complete Project Documentation
+
+-------------------------------------------------------------------
+LIVE SERVERS:
+Frontend Web App: http://localhost:5173
+Backend API:      http://localhost:5001/api/health
+
+DEMO ACCOUNTS:
+Admin:    admin@rentease.com / AdminPassword123!
+Customer: john.doe@example.com / CustomerPass123!
+===================================================================
