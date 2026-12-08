@@ -13,6 +13,10 @@ const connectDB = async () => {
       return;
     }
 
+    if (process.env.NODE_ENV === 'production') {
+      throw new Error('FATAL: MONGO_URI environment variable is required in production.');
+    }
+
     // Try connecting to default local MongoDB instance first
     try {
       console.log('Attempting to connect to local MongoDB (mongodb://127.0.0.1:27017/rentease)...');

@@ -39,6 +39,15 @@ app.use('/api/maintenance', require('./routes/maintenance'));
 app.use('/api/admin', require('./routes/admin'));
 
 // Root / healthcheck
+app.get('/', (req, res) => {
+  res.status(200).json({
+    success: true,
+    service: 'RentEase Backend API',
+    author: 'Rounak Kumari',
+    health: '/api/health'
+  });
+});
+
 app.get('/api/health', (req, res) => {
   res.status(200).json({
     success: true,
@@ -69,10 +78,10 @@ const startServer = async () => {
     }
 
     return new Promise((resolve) => {
-      serverInstance = app.listen(PORT, () => {
+      serverInstance = app.listen(PORT, '0.0.0.0', () => {
         console.log(`=======================================================`);
-        console.log(`RentEase Backend Server running on http://localhost:${PORT}`);
-        console.log(`API Health: http://localhost:${PORT}/api/health`);
+        console.log(`RentEase Backend Server running on port ${PORT}`);
+        console.log(`API Health: /api/health`);
         console.log(`=======================================================`);
         resolve(serverInstance);
       });
